@@ -35,7 +35,7 @@
 |||
 |--|--|
 |<img src="https://github.com/lopahn2/lopahn2/blob/main/assets/CKAD-9-9.jpg?raw=true" alt="CKAD Certification" width="150" style="margin-right: 20px;"> |**[🐳 CKAD: Certified Kubernetes Application Developer](https://www.credly.com/badges/bb13b90a-45d2-4f01-ba7c-c96e790fc266/linked_in_profile)**<br>**The Linux Foundation** <br>Issued: 2024. 09 · Expired: 2026. 09   <br> ID: `LF-nsgtqy18wu` |
-|<img src="https://github.com/lopahn2/lopahn2/blob/main/assets/CKAD-9-9.jpg?raw=true" alt="CKAD Certification" width="150" style="margin-right: 20px;"> |**[🐳 KCNA: Kubernetes and Cloud Native Associate](https://www.credly.com/badges/68ba7f14-65e3-4b36-b060-fe6ff87b1f61/public_url)**<br>**The Linux Foundation** <br>Issued: 2025. 12 · Expired: 2027. 12   <br> ID: `LF-zab4slt15m` |
+|<img src="https://github.com/lopahn2/lopahn2/blob/main/assets/kcna-12-12.jpg?raw=true" alt="KCNA Certification" width="150" style="margin-right: 20px;"> |**[🐳 KCNA: Kubernetes and Cloud Native Associate](https://www.credly.com/badges/68ba7f14-65e3-4b36-b060-fe6ff87b1f61/public_url)**<br>**The Linux Foundation** <br>Issued: 2025. 12 · Expired: 2027. 12   <br> ID: `LF-zab4slt15m` |
 
 
 
