@@ -34,6 +34,7 @@
 ### 📜 Certification
 |||
 |--|--|
+|<img src="https://images.credly.com/images/f2040db3-3904-4240-8966-e87b1510bea0/linkedin_thumb_blob" alt="Claude Certified Architect – Foundations badge" width="150" style="margin-right: 20px;"> |**[Claude Certified Architect – Foundations](https://www.credly.com/badges/3372f65c-d6d5-4bef-bbc3-44452c0d0aa5/public_url)**<br>**Anthropic** <br>Issued: 2026. 12 · Expires: 2027. 12 |
 |<img src="https://github.com/lopahn2/lopahn2/blob/main/assets/CKAD-9-9.jpg?raw=true" alt="CKAD Certification" width="150" style="margin-right: 20px;"> |**[🐳 CKAD: Certified Kubernetes Application Developer](https://www.credly.com/badges/bb13b90a-45d2-4f01-ba7c-c96e790fc266/linked_in_profile)**<br>**The Linux Foundation** <br>Issued: 2024. 09 · Expired: 2026. 09   <br> ID: `LF-nsgtqy18wu` |
 |<img src="https://github.com/lopahn2/lopahn2/blob/main/assets/KCNA-12-12.png?raw=true" alt="KCNA Certification" width="150" style="margin-right: 20px;"> |**[🐳 KCNA: Kubernetes and Cloud Native Associate](https://www.credly.com/badges/68ba7f14-65e3-4b36-b060-fe6ff87b1f61/public_url)**<br>**The Linux Foundation** <br>Issued: 2025. 12 · Expired: 2027. 12   <br> ID: `LF-zab4slt15m` |
 
